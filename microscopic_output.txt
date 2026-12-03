@@ -1,0 +1,14 @@
+Numpy 2.5.5; k_B T=u=c=g=1; 16 dipoles, 8 auxiliaries in the exact sum
+Isolated thermodynamic spontaneous p = 1.9985515039
+All-area bare Maxwell eigenvalue floor=15.224843485; Gibbs Hessian floor=8.224843485
+4x4 mesh minimum Maxwell eigenvalue=72.1715739; alias error <= 1.281e-03
+Uniform theorem on |h|<=8 and 0.9<=k_B T<=1.1:
+  sech^2 mean >= 0.395094835; chi >= 0.0079466468; dV_FE/dq <= -2.17915173
+Alias error bounds: chi <= 1.178e-07, dV_FE/dq <= 1.945e-03
+   h             <p>               q           V_FE               chi        dV_FE/dq
+   0    0.0000000000    0.0000000000   -0.000000000     0.00824544010     -6.90204746
+   2    0.0164895148    0.0160572574   -0.110657889     0.00824339429     -6.87030801
+   4    0.0329708930    0.0321104465   -0.220274303     0.00823732674     -6.77612590
+   8    0.0658783293    0.0641891646   -0.432426146     0.00821406358     -6.41436792
+Infinite film at kBT=u: K_ii >= 75.7442188; Ising conditional-influence row sum <= 0.3266848.
+Independent 4x4 kernel diagonal 96.6971990; direct induced-Ising maximum influence row sum 0.0360583.

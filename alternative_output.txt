@@ -1,0 +1,14 @@
+Cai et al., SI Figure S3f: E at P=-1 and -6 (MV/cm); secant (V per microC/cm^2)
+120 ns: E(-1)=-0.0844, E(-6)=0.0432, slope=-0.1023, envelope=[-0.1362, -0.0747]
+140 ns: E(-1)=-0.2226, E(-6)=0.1269, slope=-0.2813, envelope=[-0.3285, -0.2386]
+At P=-1 the reconstructed 40 nm layer-voltage difference is 0.553 V
+S3c whole-trace maximum |Q|=70.06 pC; S3e near -10 V: 11.42 microC/cm^2, or 86.70 pC with 759 um^2
+Implied common normalization for these two extrema: 613.3 um^2
+S7 separate 55 nm flake: kHz, eps_DE, eps_stack, C_stack/C_DE, inferred eps_FE
+10k: 21.943, 18.295, 0.2223, 17.252
+100k: 21.759, 17.028, 0.2087, 15.780
+Cheema et al., original MOS trace: 8.0 A geometric SiO2 reference 4.31642 microF/cm^2; above threshold 4 of 178 samples
+V=-1.780: C=4.37010 microF/cm^2, fractional excess 1.244%, reference crossover 7.9017 A
+V=-1.780: C=4.39596 microF/cm^2, fractional excess 1.843%, reference crossover 7.8552 A
+V=-1.755: C=4.35548 microF/cm^2, fractional excess 0.905%, reference crossover 7.9282 A
+V=-1.730: C=4.34101 microF/cm^2, fractional excess 0.570%, reference crossover 7.9547 A

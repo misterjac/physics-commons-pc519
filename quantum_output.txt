@@ -1,0 +1,23 @@
+Finite-mass displacive film, dimensionless hbar=1.
+All lateral areas, 0.9 <= kBT <= 1.1, |h| <= 8: m > 1.013703 suffices.
+m=4: equal-time variance bound 0.1521649; sech^2 >= 0.321400; static chi >= 0.007909590; dV_FE/dq <= -1.580900.
+Harmonic Trotter equal-time comparison (32,128,512 beads):0.15214143 0.15216348 0.15216486
+2x2 exact optical reduction, kBT=1: field h, static Kubo chi, beta equal-time uniform-mode variance, dV_FE/dq, finite-difference chi.
+ 0.0 0.008222103 0.022851991 -6.539500 0.008222103
+ 4.0 0.008215338 0.022842168 -6.434219 0.008215338
+ 8.0 0.008195800 0.022813775 -6.129615 0.008195800
+Same finite-mass bare 2x2 film: Pr(|mean p|>1)=0.975758; central density / peak density=0.001574.
+Infinite isolated 2D film, m=4, kBT=1: local activity <= 0.08070467, Peierls contour probability <= 0.16775571, spontaneous p >= 1.1226868.
+Same m=4 in the loaded film: dV_FE/dq <= -1.5808997 at all stated biases and temperatures.
+Infinite isolated 2D film, m=100, kBT=1: local activity <= 0.00289884, Peierls contour probability <= 0.04901814, spontaneous p >= 1.7990766.
+Same m=100 in the loaded film: dV_FE/dq <= -2.1545251 at all stated biases and temperatures.
+Independently charge-clamped film: all lateral areas, |q| <= 1/16.
+  classical: |mean p| <= 0.0642570; dV_FE/dq <= -2.2107029; dV/dq >= 248.8032129.
+  quantum m=4: |mean p| <= 0.0642570; dV_FE/dq <= -1.6123048; dV/dq >= 248.8032129.
+  2x2 m=4, q=0.00000: dV_FE/dq=-6.7199335, voltage secant=-6.7199331.
+  2x2 m=4, q=0.03125: dV_FE/dq=-6.6103949, voltage secant=-6.6103950.
+  2x2 m=4, q=0.06250: dV_FE/dq=-6.2936494, voltage secant=-6.2936491.
+Positive electrostatic patch kernel: diagonal >= 93.26371108, full potential lower curvature >= 51.52742215.
+  fixed voltage: one-ion RMS <= 0.2048686; Pr(|p_e| >= 1) <= 1.8375254e-05; dV_FE/dq <= -5.3466631.
+  fixed charge: one-ion RMS <= 0.2042763; Pr(|p_e| >= 1) <= 1.7545442e-05; dV_FE/dq <= -5.3789932.
+  area-uniform |d chi/dh| bound 0.00046780; 2x2 at h=4: Kubo difference -0.00000335, mean curvature -0.00000335.

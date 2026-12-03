@@ -1,0 +1,7 @@
+PTO/SrRuO3, Fig. 1, left. Polyline vertices: 186
+Ti1--Ti2: mean -0.00262860, range [-0.00952852,0.00635406], field step -1.3508 mV/nm, endpoint test 0.00001787
+AO--Ti2: mean -0.00686353, range [-0.00952852,-0.00326884], field step -3.5270 mV/nm, endpoint test 0.00001440
+Ti2 + one indicated spacing: mean -0.01062812, range [-0.01119753,-0.00952852], field step -5.4616 mV/nm, endpoint test 0.00000187
+Table 1: stack +1.99745 mV; bulk assigned -13.71825 mV; interfaces +15.71570 mV; critical cells 7.4464
+Pt/BTO/Pt, 5 cells, 0.4-->0.5 e: delta sigma 0.108074 C/m^2; bulk cell +0.150113 V, interface pair +0.296079 V, stack +1.046642 V
+Wu 1S1B1C, fractions of total dipole slope at D=0 (AO plus half of each neighboring TiO2): S 0.32971096, B 0.34359431, C 0.32669473

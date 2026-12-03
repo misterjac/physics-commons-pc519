@@ -1,0 +1,32 @@
+Yang-Liu 3/3 1x1 300 K; model SHA256 3fe39bbd1083ef71ef6060500bda02bb518787b9b692c2ce876b3e5bbd78f09a
+1024 draws x 4 chains; seed 525, warmup 144, step .25; b=6
+Sampler: basin-wall proposal rejections incl. warmup=7; max accepted |u_ia|=0.5614 A
+Sampler: largest ordinary split-Rhat among 87 modes, their squares, P and energy q2 1.015
+Sampler: split-Rhat P_x,P_y,P_z,energy [1.007 1.011 1.    1.001]
+sigma_charge=0.0246117 C/m^2; D targets 0, +/-0.020 C/m^2
+g = epsilon0*b*d<E>/dD, listed stack then PTO. +/- denotes approximate chain SE.
+t3 intervals use arithmetic means of the four chain estimates.
+Q tangent at 0: pooled=[-0.06464  0.08552] chain_SE=[0.04325 0.03555]; approx 95% t3=[-0.20992  0.06538 -0.033    0.19325]
+  chain means stack: [ 0.02453 -0.02369 -0.13625 -0.15367] PTO: [0.12472 0.15461 0.00422 0.03694]
+Q tangent at +D: pooled=[-0.04712  0.05928] chain_SE=[0.02542 0.05126]; approx 95% t3=[-0.12842  0.03336 -0.10634  0.21995]
+  chain means stack: [ 0.00129 -0.00858 -0.09169 -0.09114] PTO: [ 0.04541  0.17511 -0.07312  0.07982]
+Q secant -D to +D: pooled=[-0.0583   0.07702] chain_SE=[0.03737 0.03945]; approx 95% t3=[-0.18219  0.05564 -0.05291  0.19819]
+  chain means stack: [ 0.0175  -0.01721 -0.12097 -0.13241] PTO: [ 0.09771  0.1635  -0.02452  0.05387]
+E tangent at mean D=0: pooled=[0.01517 0.00562] chain_SE=[0.00064 0.00287]; approx 95% t3=[ 0.01323  0.01727 -0.00332  0.01497]
+  chain means stack: [0.01668 0.01434 0.01403 0.01595] PTO: [ 0.00784  0.00932 -0.00274  0.00889]
+E tangent at mean D=+D: pooled=[0.01525 0.00566] chain_SE=[0.00064 0.00286]; approx 95% t3=[ 0.0133   0.01735 -0.00325  0.01498]
+  chain means stack: [0.01675 0.01441 0.0141  0.01603] PTO: [ 0.00795  0.0093  -0.00268  0.00891]
+E secant matched +/-D: pooled=[0.0152  0.00563] chain_SE=[0.00064 0.00287]; approx 95% t3=[ 0.01325  0.0173  -0.00329  0.01498]
+  chain means stack: [0.0167  0.01437 0.01405 0.01598] PTO: [ 0.00788  0.00931 -0.00272  0.0089 ]
+Paired comparisons Q minus E for the same underlying chain, stack then PTO.
+  Q tangent at 0: pooled diff [-0.07982  0.07989], chain approx 95% t3 [-0.22448  0.04943 -0.03255  0.18114]
+  Q tangent at +D: pooled diff [-0.06237  0.05362], chain approx 95% t3 [-0.14317  0.01746 -0.10418  0.20606]
+  Q secant -D to +D: pooled diff [-0.0735   0.07139], chain approx 95% t3 [-0.1968   0.0397  -0.05118  0.18478]
+Fixed-Q overlap and serial diagnostics (each independent HMC chain has 1024 draws).
+  D=0.000: paired-weight Kish n=487.7/4096, per chain [145.22697 116.27395  97.89856 128.45604]
+  PTO tangent influence split-Rhat 0.9997, IPS IAT [1.71695 1.77527 1.77959 1.35016], quarter-batch SE 0.06516
+  D=0.020: paired-weight Kish n=656.5/4096, per chain [189.41514 152.70416 135.79156 179.03412]
+  PTO tangent influence split-Rhat 1.0008, IPS IAT [1.94926 2.05724 1.59592 2.081  ], quarter-batch SE 0.03932
+Field-integral delta V between +/-D, mV [stack, PTO]; Q then E: [-103.7716    68.54899   27.04923    5.01384]
+Raw zero-field RMS stack polarization C/m^2: 0.19829
+Symmetry, directly differentiated fixed-D voltages, and the exact two-state test passed.

@@ -1,0 +1,21 @@
+SPS bulk parameter design, equilibrated neutral blocking mobile charge; n_eff is a model input
+n_eff/cm^-3  all-mode floor/Mm F^-1  small-signal P_center/P_surface  dV_FE/dq at zero / m²F^-1
+   0.0e+00            5.588145                     1.0000000                  -0.7200643
+  q=0.0132669 C/m², computed layer=-8.44464 mV, nonuniformity=0.0000%, certified <= 0.0000%
+  With finite axial stiffness: allowed q < 0.0221108 if stable, maximum relative spread <= 0.0089%, true zero-bias slope -0.7200643 m²/F
+   1.0e+16            5.443562                     1.0024955                  -0.7212621
+  q=0.0132339 C/m², computed layer=-8.43829 mV, nonuniformity=0.2206%, certified <= 0.2496%
+  With finite axial stiffness: allowed q < 0.0220557 if stable, maximum relative spread <= 0.2588%, true zero-bias slope -0.7212621 m²/F
+   1.0e+17            4.287951                     1.0254304                  -0.7322618
+  q=0.0129379 C/m², computed layer=-8.38082 mV, nonuniformity=2.2464%, certified <= 2.5433%
+  With finite axial stiffness: allowed q < 0.0215619 if stable, maximum relative spread <= 2.5550%, true zero-bias slope -0.7322583 m²/F
+   3.0e+17            2.895669                     1.0796606                  -0.7582090
+  q=0.0122880 C/m², computed layer=-8.25114 mV, nonuniformity=7.0257%, certified <= 7.9668%
+  With finite axial stiffness: allowed q < 0.0204786 if stable, maximum relative spread <= 7.9797%, true zero-bias slope -0.7581755 m²/F
+   1.0e+18            1.355373                     1.3138238                  -0.8694400
+  q=0.0100979 C/m², computed layer=-7.77725 mV, nonuniformity=27.4673%, certified <= 31.3852%
+  With finite axial stiffness: allowed q < 0.0168379 if stable, maximum relative spread <= 31.3274%, true zero-bias slope -0.8689260 m²/F
+  Lateral mode of wavelength 2*pi*h has stiffness < 1.413257 Mm/F < 1.440000: uniform base is unstable.
+Finite-bias sufficient n_eff for <= 1% relative variation: 3.982068e+16 cm^-3
+Finite-bias sufficient n_eff for <= 5% relative variation: 1.927397e+17 cm^-3
+Finite-bias sufficient n_eff for <= 10% relative variation: 3.706933e+17 cm^-3

@@ -1,0 +1,12 @@
+Fixed-voltage ensemble; k_B T = 1, C_b = 0.8, C_d = 1.2
+V=0.0: Var(s)=3.5494635, capacitor=1.7578069, dV_FE/d<Q>=-0.2644426
+V=0.2: Var(s)=3.5024531, capacitor=1.7408831, dV_FE/d<Q>=-0.2589122
+V=0.5: Var(s)=3.2763162, capacitor=1.6594738, dV_FE/d<Q>=-0.2307327
+V=0.8: Var(s)=2.9320252, capacitor=1.5355291, dV_FE/d<Q>=-0.1820920
+All |V| <= 0.5: variance >= 2.5900074 (threshold 2.0)
+Analytic variance lower bound on that whole interval: 2.1676976
+2-state switching surrogate, moments through 3: -1.884002, 1.884002
+4-state switching surrogate, moments through 7: -3.708335, -1.314898, 1.314898, 3.708335
+Two rigid states: full slope -0.2644426; slope inside either state 1.2500000
+Hidden sinusoid: resolved nonzero-mode power 1.8e-30; total 2.2500; gradient power 324.0000
+Leaky positive layers: smallest apparent C 3.99999920, largest loss tangent 0.0004000, smallest local inverse slope 0.25000000

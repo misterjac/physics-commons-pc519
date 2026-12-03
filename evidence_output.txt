@@ -1,0 +1,27 @@
+Zubko Figure 2c: T/K, epsilon_STO, 1000/epsilon_PST, +/-3 pixel sensitivity
+200  617.65   0.480 [0.316, 0.643]
+350  308.82  -0.197 [-0.361, -0.034]
+400  247.06  -0.310 [-0.473, -0.146]
+450  212.12  -0.228 [-0.391, -0.065]
+
+Zubko Figure 2e: T/K, midpoint and signed limits of 1000/epsilon_PTO
+600  -1.526 [-1.830, -1.221]
+625  -1.462 [-1.783, -1.142]
+650  -1.277 [-1.609, -0.945]
+
+Yuan S7: zero-bias separation and ink envelope, microcoulomb/cm^2
+trilayer       13.11 [12.55, 13.61]
+superlattice   15.70 [15.31, 16.15]
+
+Graf 3/3 atomistic model: strain/%, phase, mean |Pz|, Axial FE gain, DE gain
+0.3 MULTI-OOP 0.23159 -1.26187 2.26187
+0.3 MONO-IP   0.05496 -10.41550 11.41550
+0.5 MONO-IP   0.00299 -6.26430 7.26430
+
+Graf 3/3 at 0.4%: Fig., cells, mean |Pz|, max |Pz|, largest planar Pz range, |P| range
+5a 384 0.216234 0.575614 1.15007135 [0.178343, 0.669625]
+5b 96 0.009544 0.010568 0.00005680 [0.183690, 0.618609]
+
+Ideal equal-amplitude coherent SHG example: I/I_ref, positive domain fraction
+0.31 0.7784
+0.11 0.6658

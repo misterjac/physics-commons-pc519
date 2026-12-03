@@ -1,0 +1,6 @@
+Accepted-manuscript SHA-256 bc75c5bed0d61d75980a0f3b97e113408d04fb4891a35b41917b363128f05e1b
+Published Fig. 3(a) from page 15, image 478 x 698 px
+lag 1000 s: coefficient 0.6424, raster pixels 2383, registration/bin variants [0.6391, 0.6446]
+lag 3000 s: coefficient 0.4372, raster pixels 1429, registration/bin variants [0.4353, 0.4383]
+lag 5000 s: coefficient 0.2458, raster pixels 495, registration/bin variants [0.2458, 0.2473]
+All digitizations preserve decay. Pixels are not independent samples.

@@ -1,0 +1,10 @@
+global curvature gap 0.10000000, critical lateral stiffness 0.16666667, voltage half interval 0.17040257
+zero-bias dV_FE/dD=-0.66666667, dV/dD=0.33333333
+q   gt      bounded-series interval           FEM 32          FEM 64
+0.45 0.200   [0.509154569, 0.509155957]    0.509155006     0.509155199
+2.00 0.200   [1.034296517, 1.034413949]    1.034334837     1.034350180
+4.00 0.004   [0.179252219, 0.179722879]    0.179434306     0.179474613
+2.30 0.013   [0.224286350, 0.224934469]    0.224575972     0.224602448
+stripe trial stiffness 0.18891616 < 0.4; small periodic side cutoff 0.62831853
+axially nonuniform trial: upper 0.0098658033, Landau threshold .0098800000, all thickness-constant modes >= 0.0099009901
+sextic local-minimum counterexample: competing uniform energy -0.03333333

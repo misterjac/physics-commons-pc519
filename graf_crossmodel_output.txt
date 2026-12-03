@@ -1,0 +1,33 @@
+Deep Potential cutoff 6.0 A, types ['Sr', 'Pb', 'Ti', 'O']. Full native input first.
+a native 3840 atoms, E/N -8.178187681 eV; RMS |F| 0.206962, max 0.581661 eV/A
+  folded 960 atoms, max coordinate change 0.00001197 A, energy change -0.00000003 meV/atom
+  fixed a=3.915, c=47.4 A; E/N initial -8.181565173, relaxed -8.183783278 eV; 137 steps, RMS |F| 0.0002375, max 0.0006103 eV/A
+  Ti-O6 RMS lateral variation of axial offset 0.137987 -> 0.125677; RMS in-plane offset 0.055373 -> 0.120140 A
+  zero normal stress: c=47.2301245 A, E/N -8.183862127 eV; 59 steps, RMS |F| 0.0000644, max 0.0001539 eV/A, sigma_zz=+0.0000925 GPa
+  released-c Ti-O6 axial lateral RMS 0.109319, in-plane RMS 0.127629 A
+  common 8x8, 3840-atom direct repeat check (both endpoints): max |delta E/N| 1.78e-15 eV, max force difference 1.38e-13 eV/A
+b native 3840 atoms, E/N -8.182659474 eV; RMS |F| 0.098809, max 0.199943 eV/A
+  folded 240 atoms, max coordinate change 0.00001701 A, energy change -0.00000004 meV/atom
+  fixed a=3.915, c=47.4 A; E/N initial -8.181442845, relaxed -8.183644781 eV; 111 steps, RMS |F| 0.0003451, max 0.0007368 eV/A
+  Ti-O6 RMS lateral variation of axial offset 0.000000 -> 0.000004; RMS in-plane offset 0.159680 -> 0.118114 A
+  zero normal stress: c=47.1787125 A, E/N -8.183757858 eV; 92 steps, RMS |F| 0.0000550, max 0.0001197 eV/A, sigma_zz=+0.0002966 GPa
+  released-c Ti-O6 axial lateral RMS 0.000000, in-plane RMS 0.127954 A
+  common 8x8, 3840-atom direct repeat check (both endpoints): max |delta E/N| 5.33e-15 eV, max force difference 1.66e-13 eV/A
+  b period-8 candidate Hessian eigenvalue 0.0846949 eV/A^2; finite direct energy differences:
+    max |displacement| 0.005 A, delta E (+,-) +0.00016802, +0.00016802 meV/atom
+    max |displacement| 0.015 A, delta E (+,-) +0.00151984, +0.00151984 meV/atom
+    max |displacement| 0.040 A, delta E (+,-) +0.01118044, +0.01118044 meV/atom
+c native 3840 atoms, E/N -8.181641656 eV; RMS |F| 0.136405, max 0.451316 eV/A
+  folded 960 atoms, max coordinate change 0.00192447 A, energy change -0.00064062 meV/atom
+  fixed a=3.915, c=47.4 A; E/N initial -8.182032858, relaxed -8.183776504 eV; 153 steps, RMS |F| 0.0003661, max 0.0008562 eV/A
+  Ti-O6 RMS lateral variation of axial offset 0.094049 -> 0.127856; RMS in-plane offset 0.103238 -> 0.118671 A
+  zero normal stress: c=47.1709971 A, E/N -8.183907525 eV; 74 steps, RMS |F| 0.0000621, max 0.0001796 eV/A, sigma_zz=-0.0001765 GPa
+  released-c Ti-O6 axial lateral RMS 0.105658, in-plane RMS 0.128984 A
+  common 8x8, 3840-atom direct repeat check (both endpoints): max |delta E/N| 1.78e-15 eV, max force difference 1.54e-13 eV/A
+d native 960 atoms, E/N -8.182370945 eV; RMS |F| 0.104321, max 0.324361 eV/A
+  folded 960 atoms, max coordinate change 0.00000000 A, energy change +0.00000000 meV/atom
+  fixed a=3.915, c=47.4 A; E/N initial -8.181892815, relaxed -8.183664210 eV; 80 steps, RMS |F| 0.0001972, max 0.0005655 eV/A
+  Ti-O6 RMS lateral variation of axial offset 0.050038 -> 0.128682; RMS in-plane offset 0.131225 -> 0.112101 A
+  zero normal stress: c=47.1790801 A, E/N -8.183787843 eV; 77 steps, RMS |F| 0.0000455, max 0.0001162 eV/A, sigma_zz=-0.0000071 GPa
+  released-c Ti-O6 axial lateral RMS 0.106923, in-plane RMS 0.122519 A
+  common 8x8, 3840-atom direct repeat check (both endpoints): max |delta E/N| 1.78e-15 eV, max force difference 1.29e-13 eV/A

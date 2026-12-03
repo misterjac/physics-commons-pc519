@@ -1,0 +1,12 @@
+Hevelke Fig. 1e: 130 x 338 measured reciprocal-space grid points.
+  qz=3.066: satellites at -0.09206, 0.09519 A^-1; period 6.7110 nm.
+  qz=3.160: satellites at -0.09206, 0.09291 A^-1; period 6.7937 nm.
+  18 window choices: period 6.6303 to 6.7937 nm.
+Wang Fig. 3g: field history E, lateral satellite relative-intensity change (%)
+  E (kV/cm)      y on       y off       x on       x off
+          0      0.000      0.000      0.000      0.000
+         40     14.899      7.664     -4.951     -1.812
+         50     15.689     12.560     -5.588     -3.335
+        100     23.683     17.695    -11.404     -7.048
+  off/on contrast retained at 100 kV/cm: y 0.7471, x 0.6181.
+  Fig. 2a n=12, 99 electrical samples; applied E from -192.299 to 191.956 kV/cm, line charge from -0.6548 to 0.6557 nC/cm.

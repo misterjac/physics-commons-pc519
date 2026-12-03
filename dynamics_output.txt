@@ -1,0 +1,5 @@
+Harmonic ramp at t=40: electrode-charge lag 0.031920680; limiting bound 0.032000000
+Quartic certified hold after ramp for bias step 0.1: strictly above 15.74002 time units
+141-point quartic master equation: max |charge lag| 0.00927420, largest forward layer increment -0.03271553, smallest forward charge increment 0.15925863
+281-point quartic master equation: max |charge lag| 0.00926885, largest forward layer increment -0.03271963, smallest forward charge increment 0.15926356
+Harmonic in-phase inverse layer capacitance changes sign at omega*tau=3.741657387

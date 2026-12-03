@@ -1,0 +1,25 @@
+Clamped 3/3 PbTiO3/SrTiO3, a=3.920 A, period=23.640 A; fixed E=0.
+Primitive seeds: energy eV/30 atoms; lowest stiffness eV/A^2 at G,X,Y,M; negative optical modes.
+symmetric  -245.35771148   -2.46279 -0.50755 -0.50755 -0.30712    11 1 1 7
+in_plane   -245.49542989   -0.88034  0.27700  0.27700 -0.13656    1 0 0 2
+normal     -245.43975991   -1.48194  0.05181  0.05181 -0.32022    6 0 0 3
+mixed      -245.50829311    0.27720  0.20710  0.20710 -0.20015    0 0 0 2
+mixed primitive (constrained translations): chi_ionic(PTO,STO)=(174.5525,166.4520), critical common background (chi_PTO-chi_average)=4.0503
+2x2 symmetry-broken relaxations: energy eV/30 atoms.
+symmetric_G     -245.51305760
+symmetric_X     -245.51217265
+symmetric_Y     -245.51305760
+symmetric_M     -245.51305760
+in_plane_G      -245.51305760
+in_plane_M      -245.51305760
+normal_G        -245.51217265
+normal_M        -245.51305760
+mixed_M         -245.51305760
+random          -245.51305760
+lowest tested state mixed_M: -245.51305760 eV/30 atoms; optical floor 0.133174 eV/A^2
+max Ti-O6 centre displacement 0.20746 A; layer-wise lateral RMS x,y,z = 0.00196  0.00196  0.00000 A
+2x2 relaxed: chi_ionic(PTO,STO)=(154.4037,148.0580), critical common background (chi_PTO-chi_average)=3.1728
+Symmetric finite-field secants: |E| V/A, chi(PTO), chi(STO), excess.
+0.00020  154.4573  148.1122  3.1726
+0.00050  154.7395  148.3966  3.1714
+0.00100  155.7767  149.4423  3.1672

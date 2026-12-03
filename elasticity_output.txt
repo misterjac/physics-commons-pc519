@@ -1,0 +1,12 @@
+SPS film design 500 nm, linear load 5 nm/200, temperature 1 K below bare T0.
+Mechanical coefficient comparison with common electrical and stress-free Landau inputs:
+2022 equibiaxial approximation: clamped beta=2.08021e+10, shift per 100 ppm=11.494 K, zero-misfit |V|<11.256 mV, |V_FE(endpoint)|=2.306 mV, gain=1.34232
+  conservative strain interval at fixed T: -8.70 < u_m/ppm < 25.06
+2024 example Q13=0: clamped beta=1.00164e+09, shift per 100 ppm=0.128 K, zero-misfit |V|<50.243 mV, |V_FE(endpoint)|=10.385 mV, gain=1.34232
+  conservative strain interval at fixed T: -783.03 < u_m/ppm < 2255.65
+2024 example Q13=0.006: clamped beta=1.00584e+09, shift per 100 ppm=0.160 K, zero-misfit |V|<50.147 mV, |V_FE(endpoint)|=10.365 mV, gain=1.34232
+  conservative strain interval at fixed T: -624.42 < u_m/ppm < 1798.73
+  full Table CI stiffness inversion, Q13=0: 0.12690 K per 100 ppm
+  full Table CI stiffness inversion, Q13=0.006: 0.15674 K per 100 ppm
+Independent 8x4 mesh, anisotropic elastic tensor, 64 triangles:
+  uniform-field equality for four amplitudes; positive excess over moment bound 0.0468552 to 0.1804851 in 32 nonuniform patterns.

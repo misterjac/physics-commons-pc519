@@ -1,0 +1,9 @@
+Ideal [Sn2P2S6 bulk-coefficient film / linear dielectric], T0-T=1 K
+DE eps_r   9: all-mode lower floor 10.97452 Mm/F; gain 1.011609; |V| < 1.376678 V, V_FE(endpoint) -10.70420 mV
+DE eps_r 100: all-mode lower floor 8.15182 Mm/F; gain 1.146147; |V| < 0.114160 V, V_FE(endpoint) -10.70420 mV
+DE eps_r 200: all-mode lower floor 5.58815 Mm/F; gain 1.342324; |V| < 0.051728 V, V_FE(endpoint) -10.70420 mV
+Explicit parameter box: all-mode floor >= 2.881863 Mm/F, worst Landau curvature magnitude <= 1.760000 Mm/F
+Zero-bias dielectric voltage gain range 1.265006 to 1.516658
+Max areal charge from 1e+17 cm^-3 over 0.5 um: 0.008011 C/m², 0.362 times calculated endpoint electrode charge
+Max areal charge from 3e+17 cm^-3 over 0.5 um: 0.024033 C/m², 1.087 times calculated endpoint electrode charge
+Endpoint |P|=0.022112789 C/m², |Q|/area=0.022111462 C/m², slope at 0=-0.720064 m²/F

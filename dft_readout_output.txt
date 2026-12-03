@@ -1,0 +1,44 @@
+basep/basem, explicit two-sign difference
+  complement cross-check: 1.776e-15 mV
+full box widths / c; enclosed common and independent ranges [mV]; numerical/grid padding [mV]
+  [0.0, 3.0] -113.76537 -39.89002 -166.57732 +19.74183 +0.13836
+  [0.2, 3.0] -79.30505 -39.94602 -111.70689 -36.90571 +0.08236
+  [0.8, 1.2] -77.75836 -66.41155 -101.45634 -48.53766 +0.05710
+  all raw common offsets up to 0.60c, enclosed mV [-113.65059, -27.21067]
+  narrow Gaussian at offsets +0.00, +0.00: -109.85283 mV
+  narrow Gaussian at offsets -0.07, +0.07: +12.60374 mV
+  Gaussian pair at ±0.9c (sigma 0.05c), unshifted planes: +26.18774 mV
+  central box-c reference -73.64427 mV
+densepw, inversion-generated second sign
+  complement cross-check: 1.776e-15 mV
+full box widths / c; enclosed common and independent ranges [mV]; numerical/grid padding [mV]
+  [0.0, 3.0] -120.90466 -43.57902 -176.13861 +17.80535 +0.13910
+  [0.2, 3.0] -85.81915 -43.63538 -117.28226 -39.71642 +0.08274
+  [0.8, 1.2] -82.82206 -71.00572 -106.48929 -53.59026 +0.05740
+  all raw common offsets up to 0.60c, enclosed mV [-120.78926, -30.66171]
+  narrow Gaussian at offsets +0.00, +0.00: -116.90962 mV
+  narrow Gaussian at offsets -0.07, +0.07: +10.58481 mV
+  Gaussian pair at ±0.9c (sigma 0.05c), unshifted planes: +24.44386 mV
+  central box-c reference -78.47363 mV
+halfp2, inversion-generated second sign
+  complement cross-check: 1.776e-15 mV
+full box widths / c; enclosed common and independent ranges [mV]; numerical/grid padding [mV]
+  [0.0, 3.0] -56.66309 -19.75279 -83.08142 +10.11155 +0.06972
+  [0.2, 3.0] -39.43198 -19.78081 -55.65529 -18.29274 +0.04170
+  [0.8, 1.2] -38.66191 -32.98870 -50.52899 -24.03044 +0.02907
+  all raw common offsets up to 0.60c, enclosed mV [-56.60566, -13.40429]
+  narrow Gaussian at offsets +0.00, +0.00: -54.70609 mV
+  narrow Gaussian at offsets -0.07, +0.07: +6.54125 mV
+  Gaussian pair at ±0.9c (sigma 0.05c), unshifted planes: +13.21577 mV
+  central box-c reference -36.60193 mV
+cutp2, inversion-generated second sign
+  complement cross-check: 1.776e-15 mV
+full box widths / c; enclosed common and independent ranges [mV]; numerical/grid padding [mV]
+  [0.0, 3.0] -113.79455 -39.88300 -166.56117 +19.68697 +0.14028
+  [0.2, 3.0] -79.31280 -39.94019 -111.71595 -36.89633 +0.08309
+  [0.8, 1.2] -77.76304 -66.41713 -101.47046 -48.54019 +0.05778
+  all raw common offsets up to 0.60c, enclosed mV [-113.67816, -27.23246]
+  narrow Gaussian at offsets +0.00, +0.00: -109.86267 mV
+  narrow Gaussian at offsets -0.07, +0.07: +12.57078 mV
+  Gaussian pair at ±0.9c (sigma 0.05c), unshifted planes: +26.20406 mV
+  central box-c reference -73.65059 mV
